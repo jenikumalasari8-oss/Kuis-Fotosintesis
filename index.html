@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis Seru Fotosintesis - Kelas SD</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts untuk font yang ramah anak -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <!-- HEADER UTAMA -->
+        <header>
+            <h1>🌱 Kuis Seru Fotosintesis ☀️</h1>
+        </header>
+
+        <!-- HALAMAN 1: FORM IDENTITAS -->
+        <div id="page-identity" class="quiz-page active">
+            <p class="intro-text">Halo Pintar! Yuk, isi antrean identitasmu dulu sebelum kita mulai petualangan kuisnya!</p>
+            <form id="form-identity">
+                <div class="form-group">
+                    <label for="student-name">Nama Lengkap:</label>
+                    <input type="text" id="student-name" placeholder="Tulis namamu di sini..." required>
+                </div>
+                <div class="form-group">
+                    <label for="student-absent">Nomor Absen:</label>
+                    <input type="number" id="student-absent" placeholder="Contoh: 12" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-class">Kelas:</label>
+                    <select id="student-class" required>
+                        <option value="" disabled selected>Pilih Kelasmu...</option>
+                        <option value="4">Kelas 4 SD</option>
+                        <option value="5">Kelas 5 SD</option>
+                        <option value="6">Kelas 6 SD</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-main">Mulai Quiz 🚀</button>
+            </form>
+        </div>
+
+        <!-- HALAMAN 2: SOAL KUIS -->
+        <div id="page-quiz" class="quiz-page">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="quiz-progress"></div>
+            </div>
+            <div class="quiz-meta">
+                <span id="question-number">Soal 1 dari 10</span>
+            </div>
+
+            <!-- Tempat Soal Tampil -->
+            <div id="question-box">
+                <h3 id="question-text">Pertanyaan akan muncul di sini...</h3>
+                <div class="options-container" id="options-box">
+                    <!-- Pilihan jawaban akan digenerate via JS -->
+                </div>
+            </div>
+
+            <button id="btn-next" class="btn-main" disabled>Selanjutnya ➡️</button>
+        </div>
+
+        <!-- HALAMAN 3: HASIL & SKOR -->
+        <div id="page-result" class="quiz-page">
+            <h2>🎉 Wah, Kamu Hebat! 🎉</h2>
+            <div class="result-box">
+                <p>Terima kasih sudah menyelesaikan kuis ini.</p>
+                <div class="score-display">
+                    <span id="display-score">0</span>
+                    <small>Skor Kamu</small>
+                </div>
+                <p class="detail-result">Jawaban Benar: <strong id="display-correct">0</strong> dari 10 soal</p>
+                
+                <div class="motivation-card">
+                    <p id="motivation-text">Pesan motivasi...</p>
+                </div>
+            </div>
+            <p class="saving-status" id="saving-status">⏳ Menyimpan nilaimu ke laptop Ibu/Bapak Guru...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
